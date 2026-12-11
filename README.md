@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Spaceship cockpit with a FYUTUREVIZION seat" width="100%">
+  <img src="assets/banner.png" alt="Spaceship cockpit with a FYUTUREVIZION seat" width="100%">
 </p>
 
 # Fyuturevizion
